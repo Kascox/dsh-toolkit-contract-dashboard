@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Contracts dashboard",
+    "description": "Opens a Binance USDT-M perpetual futures public market panel from the left sidebar, covering mainstream, TradFi US equity and watchlisted USDT perpetual contracts. View last price, 24h change, turnover, funding rate and open interest, search all contracts to add to the watchlist and refresh manually. Read-only market data: no trading, account or positions, and no API key. Your watchlist and UI preferences stay in this browser."
+  }
+}

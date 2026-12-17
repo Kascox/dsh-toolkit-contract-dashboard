@@ -1,0 +1,4 @@
+- insert:
+    - id: 'dsh-toolkit-contract-dashboard:contracts'
+      name: 'dsh-toolkit-contract-dashboard'
+      config: {}
